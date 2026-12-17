@@ -71,7 +71,7 @@ python multi_factor_auth.py --generate --algorithm SHA256 --digits 8 --interval 
 Verify a TOTP code:
 
 ```bash
-python multi_factor_auth.py --verify 123456 --algorithm SHA256 --digits 8 --interval 60 --window 2
+python multi_factor_auth.py --verify 12345678 --algorithm SHA256 --digits 8 --interval 60 --window 2
 ```
 
 ## Note
