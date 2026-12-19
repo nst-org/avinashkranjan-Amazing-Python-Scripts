@@ -38,7 +38,7 @@ def play_game(username, questions, answers, options):
     print("Hello,", username, "welcome to the QUIZ game")
     print("All the Best for the Game :>")
     score = 0
-    for i in range(5):
+    for i in range(len(questions)):
         current_questions = questions[i]
         # print(questions[i])
         correct_answer = answers[i]
