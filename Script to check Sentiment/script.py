@@ -9,13 +9,13 @@ def detect_sentiment():
 
     sentiment_dict = sid_obj.polarity_scores(sentence)
 
-    string = str(sentiment_dict['neg']*100) + "% Negative"
+    string = str(round(sentiment_dict['neg']*100, 1)) + "% Negative"
     negativeField.insert(10, string)
 
-    string = str(sentiment_dict['neu']*100) + "% Neutral"
+    string = str(round(sentiment_dict['neu']*100, 1)) + "% Neutral"
     neutralField.insert(10, string)
 
-    string = str(sentiment_dict['pos']*100) + "% Positive"
+    string = str(round(sentiment_dict['pos']*100, 1)) + "% Positive"
     positiveField.insert(10, string)
 
     if sentiment_dict['compound'] >= 0.05:
