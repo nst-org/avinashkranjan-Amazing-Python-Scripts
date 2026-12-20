@@ -55,6 +55,27 @@ Selection Sort | O(n^2) | O(n^2) | O(n^2)
 
     Note: Replace `filename.py` with the name of the python file which is to be executed.
 
+4. Example (Bubble Sort)
+
+    ```bash
+    python Bubble_Sort.py
+    ```
+
+    First enter how many numbers you want to sort, then enter each number on its own line, pressing Enter after each one:
+
+    ```
+    Enter size of array: 5
+
+    Enter element: 5
+    Enter element: 2
+    Enter element: 9
+    Enter element: 1
+    Enter element: 7
+
+    Elements are:  [5, 2, 9, 1, 7]
+    After sorting elements are:  [1, 2, 5, 7, 9]
+    ```
+
 ## **Author**
 
 - [Himanshu Agarwal](https://github.com/himanshu-03)
