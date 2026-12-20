@@ -10,7 +10,7 @@ A graphical user interface (GUI) application that calculates your Body Mass Inde
 
 ## Functionality
 - Enter Weight: Use the slider to select your weight in kilograms.
-- Enter Height: Input your height in meters square in the provided text field.
+- Enter Height: Enter your height in meters in the provided text field.
 - Calculate BMI: Click the "Click to Check Your BMI" button to calculate your BMI.
 - Display Result: The calculated BMI value will be displayed below the button.
 - BMI Table: Refer to the BMI table on the right side for interpretation of the calculated BMI.
