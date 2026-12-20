@@ -10,10 +10,10 @@ To run the game, you'll need Python 3.x installed on your computer. If you don't
 
 1. Clone or download this repository to your local machine.
 2. Open a terminal or command prompt and navigate to the project directory.
-3. Run the `number_guessing_game.py` script using the following command:
+3. Run the `numberguess.py` script using the following command:
 
 ```bash
-python number_guessing_game.py
+python numberguess.py
 ```
 
 4. The program will ask you to input a range (a positive integer greater than 0) to generate a random number.
