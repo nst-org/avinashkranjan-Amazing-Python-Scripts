@@ -115,17 +115,11 @@ def select_task_by_name():
         Number.set(rows[0][2])
 
 
-"""
-Editing phone no, if name not found then it gives a warning saying "NOT Found"
-"""
-
-
 def update_task():
-    """
-    update priority, begin_date, and end date of a task
-    :param conn:
-    :param task:
-    :return: project id
+    """Update the phone number for the name entered in the form.
+
+    The tasks table stores phone numbers in the status_id column.
+    If the name is blank or missing from the contact list, show a warning.
     """
     sql = ''' UPDATE tasks
               SET status_id = ?   
