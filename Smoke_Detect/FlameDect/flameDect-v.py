@@ -28,9 +28,9 @@ while 1:
             x1, y1 = width, height
             x2, y2 = 0, 0
             n = 1
-            for i in range(height):
-                for j in range(width):
-                    if binary[i][j] == 255:
+            for j in range(height):
+                for i in range(width):
+                    if binary[j][i] == 255:
                         if i < x1:
                             x1 = i
                         if i > x2:
