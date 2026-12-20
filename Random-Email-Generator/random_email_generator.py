@@ -9,6 +9,10 @@ def getcount():
     rownums = input("How many email addresses?: ")
     try:
         rowint = int(rownums)
+        if rowint <= 0:
+            print("Please enter a positive integer")
+            return getcount()
+
         return rowint
     except ValueError:
         print("Please enter an integer value")
