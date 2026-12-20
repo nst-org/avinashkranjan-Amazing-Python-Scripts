@@ -115,20 +115,24 @@ class Scraper:
         return True
 
 
+def get_time_delay(choice):
+    """Return the check interval in seconds, defaulting to 6 hours."""
+    cleaned = choice.strip()
+    if cleaned == "1":
+        return 60 * 60
+    if cleaned == "2":
+        return 3 * 60 * 60
+    return 6 * 60 * 60
+
+
 def main():
     url = input("Paste the link of the Amazon product:")
     budget = int(input("Enter you budget price:"))
     u_email = input("Enter your email:")
-    inp_str = ("How frequuently would you like to check the price?"
-               "\n1.Every hour\n2.Every 3 hours\n3.Every 6 hours"
-               "\nEnter your choice(default is 6 hours):")
-    time_choice = int(input(inp_str))
-    if time_choice == 1:
-        time_delay = 60 * 60
-    elif time_choice == 2:
-        time_delay = 3 * 60 * 60
-    else:
-        time_delay = 6 * 60 * 60
+    inp_str = ("How frequently would you like to check the price?"
+               "\n1. Every hour\n2. Every 3 hours\n3. Every 6 hours"
+               "\nEnter your choice (default is 6 hours): ")
+    time_delay = get_time_delay(input(inp_str))
     msg = ("Great! Now just sit back and relax."
            "Minimize this program and be sure "
            "that it is running.\nAdditionally, ensure that there"
